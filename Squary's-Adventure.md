@@ -1,1 +1,1 @@
-Squary's Adventure is an upcoming project that was scheduled to be released on September 28, 2021.
+Squary's Adventure is an upcoming project that was scheduled to be released on September 28, 2021. It will include a playable Squary, SquarRed-like enemies, square NPCs, and boss battles. It will also include cutscenes.
