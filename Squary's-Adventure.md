@@ -1,0 +1,1 @@
+Squary's Adventure is an upcoming project that was scheduled to be released on September 28, 2021.
