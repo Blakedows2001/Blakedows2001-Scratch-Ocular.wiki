@@ -1,1 +1,1 @@
-{{ISSUE-TEMPLATE}
+{{.github/ISSUE-TEMPLATE}}
