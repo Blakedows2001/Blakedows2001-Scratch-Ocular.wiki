@@ -1,1 +1,1 @@
-{{#expr: {{CURRENTYEAR}} - 912}}
+{{ISSUE-TEMPLATE}
